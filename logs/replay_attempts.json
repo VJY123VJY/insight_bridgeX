@@ -1,0 +1,17 @@
+[
+  {
+    "nonce": "0f7ef3f6-a377-4d54-99de-7f25553231f7",
+    "timestamp": 1763648604.9418054,
+    "action": "REJECT"
+  },
+  {
+    "nonce": "bc519234-7f13-4eef-abe0-05c4c24c3296",
+    "timestamp": 1763648799.7929833,
+    "action": "REJECT"
+  },
+  {
+    "nonce": "31895b28-5b5f-47af-8ebc-12203c67f866",
+    "timestamp": 1763648892.2483964,
+    "action": "REJECT"
+  }
+]
